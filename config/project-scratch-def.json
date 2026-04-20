@@ -1,13 +1,22 @@
 {
-  "orgName": "Demo company",
+  "orgName": "Summit Coffee Dev",
   "edition": "Developer",
-  "features": ["EnableSetPasswordInApi"],
+  "features": [
+    "EnableSetPasswordInApi",
+    "Communities",
+    "MultiCurrency",
+    "PlatformEvents",
+    "ChangeDataCapture"
+  ],
   "settings": {
     "lightningExperienceSettings": {
       "enableS1DesktopEnabled": true
     },
     "mobileSettings": {
       "enableS1EncryptedStoragePref2": false
+    },
+    "languageSettings": {
+      "language": "en_US"
     }
   }
 }
